@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://media.licdn.com/dms/image/v2/D4D16AQHb_2gORgNPYg/profile-displaybackgroundimage-shrink_350_1400/B4DZpUtXg4IAAY-/0/1762357776791?e=1796256000&v=beta&t=CNmJtfNbHEv4CR-seRBlhwuoyWBJlAohFC4EAi74TJg" alt="Jahangir Alom - Web Developer Banner" width="100%" />
+<img
+  src="https://media.licdn.com/dms/image/v2/D4D16AQHb_2gORgNPYg/profile-displaybackgroundimage-shrink_350_1400/B4DZpUtXg4IAAY-/0/1762357776791?e=1799280000&v=beta&t=EzNvNt1rm3dH_f5Nyfmj-X9YDcKdSON3TwFX2RjrdL4"
+  alt="Jahangir Alom - Web Developer Banner"
+  width="100%"/>
 
 # Hi there 👋, I'm Jahangir Alom
 
