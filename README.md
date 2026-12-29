@@ -7,7 +7,7 @@
 
 # Hi there 👋, I'm Jahangir Alom
 
-**Full Stack Developer with a focus on Front-end development**
+**Shopify & Frontend Developer at Ionic Corporation**
 
 <a href="https://github.com/jahangiralom99"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/jahangiralom99/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -20,7 +20,7 @@
 
 ## 👨‍💻 About Me
 
-Hello, I'm Jahangir, a passionate **Shopify & Frontend Developer** focused on building scalable, user-centric web solutions. I create high-converting e-commerce stores and robust web applications that drive real business growth, using modern technologies like Shopify 2.0, Next.js, and React to bridge premium design with technical scalability.
+Hello, I'm Jahangir, a passionate **Shopify & Frontend Developer** at **Ionic Corporation**, focused on building scalable, user-centric web solutions. I create high-converting e-commerce stores and robust web applications that drive real business growth, using modern technologies like Shopify 2.0, Next.js, and React to bridge premium design with technical scalability.
 
 **My technical arsenal:**
 
@@ -30,8 +30,7 @@ Hello, I'm Jahangir, a passionate **Shopify & Frontend Developer** focused on bu
 
 Throughout my career, I've stayed committed to delivering high-quality, pixel-perfect code in collaborative environments. I thrive on solving complex logic problems and turning design visions into functional reality. Let's build something exceptional together.
 
-- 🔭 Currently working at **Ionic Corporation**
-- 🌱 Currently working as a **Shopify & Frontend Developer**
+- 🔭 Currently working as a **Shopify & Frontend Developer** at **Ionic Corporation**
 - 💬 Ask me about **Shopify, React, Next.js, and web development**
 - 🌐 Portfolio: [jahangir-portfolio--eight.vercel.app](https://jahangir-portfolio--eight.vercel.app/)
 - 😄 You can call me **Milon**
